@@ -1,0 +1,13 @@
+interface:
+  display_name: 图片重绘为可编辑 PPT
+  short_description: 调用本机 PowerPoint 逐组件重绘原图，生成可拆分、可复用的图形与文字
+  default_prompt: 使用 $redraw-in-powerpoint 调用本机 PowerPoint，按原图逐组件重绘，保留可编辑文字和形状，并提供可单独复制的组件页。
+  icon_small: ./assets/icon.svg
+  icon_large: ./assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
